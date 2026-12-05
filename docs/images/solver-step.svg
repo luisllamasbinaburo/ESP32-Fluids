@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="230" rx="14" fill="#14112b"/>
+
+  <text x="24" y="38" fill="#c9c3ff" font-size="15" font-weight="600">Velocity</text>
+  <text x="24" y="148" fill="#ffd27a" font-size="15" font-weight="600">Ink</text>
+
+  <!-- velocity row -->
+  <g font-size="14" text-anchor="middle">
+    <rect x="110" y="52" width="120" height="56" rx="10" fill="#3a2a80"/>
+    <text x="170" y="76" fill="#fff" font-weight="600">Add forces</text>
+    <text x="170" y="96" fill="#c9c3ff" font-size="12">emitter + tilt</text>
+
+    <rect x="260" y="52" width="120" height="56" rx="10" fill="#3a2a80"/>
+    <text x="320" y="76" fill="#fff" font-weight="600">Diffuse</text>
+    <text x="320" y="96" fill="#c9c3ff" font-size="12">viscosity</text>
+
+    <rect x="410" y="52" width="120" height="56" rx="10" fill="#6b2a8f"/>
+    <text x="470" y="76" fill="#fff" font-weight="600">Project</text>
+    <text x="470" y="96" fill="#e9c3ff" font-size="12">no divergence</text>
+
+    <rect x="560" y="52" width="120" height="56" rx="10" fill="#3a2a80"/>
+    <text x="620" y="76" fill="#fff" font-weight="600">Advect</text>
+    <text x="620" y="96" fill="#c9c3ff" font-size="12">along itself</text>
+
+    <rect x="710" y="52" width="120" height="56" rx="10" fill="#6b2a8f"/>
+    <text x="770" y="76" fill="#fff" font-weight="600">Project</text>
+    <text x="770" y="96" fill="#e9c3ff" font-size="12">no divergence</text>
+  </g>
+  <g stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="230" y1="80" x2="257" y2="80"/>
+    <line x1="380" y1="80" x2="407" y2="80"/>
+    <line x1="530" y1="80" x2="557" y2="80"/>
+    <line x1="680" y1="80" x2="707" y2="80"/>
+    <path d="M770,108 L770,135 L650,135 L650,158"/>
+  </g>
+
+  <!-- ink row -->
+  <g font-size="14" text-anchor="middle">
+    <rect x="110" y="160" width="120" height="56" rx="10" fill="#b3411f"/>
+    <text x="170" y="184" fill="#fff" font-weight="600">Add ink</text>
+    <text x="170" y="204" fill="#ffd9b0" font-size="12">emitter</text>
+
+    <rect x="260" y="160" width="120" height="56" rx="10" fill="#b3411f"/>
+    <text x="320" y="184" fill="#fff" font-weight="600">Diffuse</text>
+    <text x="320" y="204" fill="#ffd9b0" font-size="12">off by default</text>
+
+    <rect x="410" y="160" width="270" height="56" rx="10" fill="#d8781c"/>
+    <text x="545" y="184" fill="#fff" font-weight="600">Advect with the velocity</text>
+    <text x="545" y="204" fill="#fff1d0" font-size="12">trace each cell back in time, interpolate</text>
+
+    <rect x="710" y="160" width="120" height="56" rx="10" fill="#e8b81c"/>
+    <text x="770" y="184" fill="#2a1a00" font-weight="600">Fade + draw</text>
+    <text x="770" y="204" fill="#4a3300" font-size="12">x0.99, palette</text>
+  </g>
+  <g stroke="#888" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="230" y1="188" x2="257" y2="188"/>
+    <line x1="380" y1="188" x2="407" y2="188"/>
+    <line x1="680" y1="188" x2="707" y2="188"/>
+  </g>
+</svg>
